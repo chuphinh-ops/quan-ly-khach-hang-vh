@@ -1,0 +1,5 @@
+{
+  "name": "Customer Information Form",
+  "description": "An application to input and display a list of customers.",
+  "requestFramePermissions": []
+}
